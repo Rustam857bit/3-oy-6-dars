@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AOS Fade Animatsiyalari</title>
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>AOS Fade Animatsiyalari</h1>
+
+    <h2>Oddiy Fade Yo'nalishlari</h2>
+    <div class="container">
+        <div class="box" data-aos="fade-up">Fade Up <span>data-aos="fade-up"</span></div>
+        <div class="box" data-aos="fade-down">Fade Down <span>data-aos="fade-down"</span></div>
+        <div class="box" data-aos="fade-right">Fade Right <span>data-aos="fade-right"</span></div>
+        <div class="box" data-aos="fade-left">Fade Left <span>data-aos="fade-left"</span></div>
+    </div>
+
+    <h2>Burchaklardan Chiquvchi Fade</h2>
+    <div class="container">
+        <div class="box" data-aos="fade-up-right">Fade Up Right <span>data-aos="fade-up-right"</span></div>
+        <div class="box" data-aos="fade-up-left">Fade Up Left <span>data-aos="fade-up-left"</span></div>
+        <div class="box" data-aos="fade-down-right">Fade Down Right <span>data-aos="fade-down-right"</span></div>
+        <div class="box" data-aos="fade-down-left">Fade Down Left <span>data-aos="fade-down-left"</span></div>
+    </div>
+
+    <h2>Fade Qo'shimcha Sozlamalar Bilan</h2>
+    <div class="container">
+        <div class="box" data-aos="fade-up" data-aos-duration="3000">
+            Sekin Fade (3s)
+            <span>data-aos-duration="3000"</span>
+        </div>
+        <div class="box" data-aos="fade-right" data-aos-delay="500">
+            Kechikuvchi Fade
+            <span>data-aos-delay="500"</span>
+        </div>
+    </div>
+
+    <footer>Faqat Fade Effektlari Plagiti</footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000, 
+            once: false   
+        });
+    </script>
+</body>
+</html>
